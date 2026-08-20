@@ -1,4 +1,4 @@
-                                               💰 Simple Interest Checker using Python Tkinter
+                                        💰 Simple Interest Checker using Python Tkinter
 
 A simple **Interest Checker** application built using **Python** and **Tkinter**. The application allows users to enter the **Principal Amount, Rate of Interest, and Time Period** and calculates the Simple Interest instantly. It also validates user inputs and displays error messages for invalid or empty fields.
 
